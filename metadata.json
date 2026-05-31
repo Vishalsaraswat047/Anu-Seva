@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS AI",
+  "description": "An Autonomous Startup Operating System to create, manage, and scale businesses with a collaborative AI employee workforce.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
